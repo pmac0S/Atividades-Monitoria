@@ -14,3 +14,18 @@ while True:
             quantidade_alunos.append(quantidade)
     else:
         print("Opção inválida!")
+
+if len(quantidade_alunos) > 0: #if len(quantidade_alunos) > 0:
+
+    media = sum(quantidade_alunos) / len(quantidade_alunos)
+    maior = max(quantidade_alunos)
+    indice = quantidade_alunos.index(maior) # troquei. indice = quantidade_alunos.index(maior)
+    mais_integrantes = nomes_projetos[indice] # fez errado. mais_integrantes = nomes_projetos[indice]
+
+    for i in range(len(nomes_projetos)):
+        print("\nProjetos aprovados para fomento")
+        print(f"{i+1}. {nomes_projetos[i]} - {quantidade_alunos[i]} alunos")
+    print(f"\nProjeto com maior número de aluno: {mais_integrantes}")
+    print(f"Média de alunos por projetos aprovado: {media} alunos")
+else:
+    print("Nenhum projeto cadastrado!")

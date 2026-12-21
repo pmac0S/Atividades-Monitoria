@@ -33,13 +33,17 @@ while True:
         print(f"Total de brinquedos cadastrados até o momento: {len(nomes)}")
     else:
         print("Opção inválida!")
-maior = max(quantidades)
-indice = quantidades.index(maior)
-mais_brinquedos = nomes[indice]
-menor = min(quantidades)
-indice_2 = quantidades.index(menor)
-menos_brinquedos = nomes[indice_2]
-total = sum(quantidades)
-print(f"Total: {total}")
-print(f"Maior quantidade de brinquedos: {mais_brinquedos}")
-print(f"Menor quantidade de brinquedos: {menos_brinquedos}")
+
+if len(nomes) == 0:
+    print("Nnenhum brinquedo cadastrado!")
+else:
+    maior = max(quantidades)
+    indice = quantidades.index(maior)
+    mais_brinquedos = nomes[indice]
+    menor = min(quantidades)
+    indice_2 = quantidades.index(menor)
+    menos_brinquedos = nomes[indice_2]
+    total = sum(quantidades)
+    print(f"Total: {total}")
+    print(f"Maior quantidade de brinquedos: {mais_brinquedos}")
+    print(f"Menor quantidade de brinquedos: {menos_brinquedos}")
